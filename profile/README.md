@@ -29,3 +29,13 @@ VapeurAI 聚合海内外大模型，为开发者和团队提供统一 API 接入
 - **团队管理** — 按需分配成员权限，用量与费用清晰可查。
 
 [访问官网](https://vapeur.ai)
+
+---
+
+## API Documentation / API 文档
+
+Explore our API documentation to get started with VapeurAI.
+
+查看 API 接入文档，开始使用 VapeurAI。
+
+[View API Documentation / 查看 API 文档](https://vapeur.ai/doc)
